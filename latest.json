@@ -1,0 +1,29 @@
+{
+  "version": "3.29.1",
+  "date": "2026-12-08",
+  "notes": "GA8S-FLIX 3.29.1\n- Continue Watching, progress and My List now stay in step across all your devices.\n- Parental PIN is kept with your account: no setting it up again after updates or on new devices.\n- Watch Party: new Now Playing panel with synced playback controls, member status, Invite Friends and Lounge Chat.\n- Watch Party lounges can now be created by verified trial and paid members.\n- Reliability fixes for sync after sleep, network drops and app restarts.",
+  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.1",
+  "files": {
+    "android-arm64-v8a": {
+      "urls": [
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.1/GA8S-FLIX-3.29.1-android.apk"
+      ],
+      "sha256": "79f44aa5680aae0315c19140e493782f722aad6b7cbd6f87a96eff031e5ffe03",
+      "size": 202852436
+    },
+    "android-armeabi-v7a": {
+      "urls": [
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.1/GA8S-FLIX-3.29.1-android.apk"
+      ],
+      "sha256": "79f44aa5680aae0315c19140e493782f722aad6b7cbd6f87a96eff031e5ffe03",
+      "size": 202852436
+    },
+    "android-x86_64": {
+      "urls": [
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.1/GA8S-FLIX-3.29.1-android.apk"
+      ],
+      "sha256": "79f44aa5680aae0315c19140e493782f722aad6b7cbd6f87a96eff031e5ffe03",
+      "size": 202852436
+    }
+  }
+}
