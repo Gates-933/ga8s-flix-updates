@@ -1,29 +1,29 @@
 {
-  "version": "3.29.1",
-  "date": "2026-12-08",
-  "notes": "GA8S-FLIX 3.29.1\n- Continue Watching, progress and My List now stay in step across all your devices.\n- Parental PIN is kept with your account: no setting it up again after updates or on new devices.\n- Watch Party: new Now Playing panel with synced playback controls, member status, Invite Friends and Lounge Chat.\n- Watch Party lounges can now be created by verified trial and paid members.\n- Reliability fixes for sync after sleep, network drops and app restarts.",
-  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.1",
+  "version": "3.29.2",
+  "date": "2026-12-09",
+  "notes": "GA8S-FLIX 3.29.2\n- Music keeps playing when your TV would go to its screensaver, and when you leave the app.\n- Phones: music controls in the notification drawer and on the lock screen, with headphone and Bluetooth buttons.\n- Watch Party from Lounges: press the gold Watch Party button on a movie and your lounge gets a Join button.\n- Clearer messages when Party can't be reached.\n- Manage Devices on TV: removing a device now starts on Cancel, so one press can't remove it by mistake.",
+  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.2",
   "files": {
     "android-arm64-v8a": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.1/GA8S-FLIX-3.29.1-android.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.2/GA8S-FLIX-3.29.2-android-arm64-v8a.apk"
       ],
-      "sha256": "79f44aa5680aae0315c19140e493782f722aad6b7cbd6f87a96eff031e5ffe03",
-      "size": 202852436
+      "sha256": "3a1a7cbeccd1a9210097afde84cf7f14beb9c5169ef790d6e1acae55ba6fae3a",
+      "size": 77892402
     },
     "android-armeabi-v7a": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.1/GA8S-FLIX-3.29.1-android.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.2/GA8S-FLIX-3.29.2-android-armeabi-v7a.apk"
       ],
-      "sha256": "79f44aa5680aae0315c19140e493782f722aad6b7cbd6f87a96eff031e5ffe03",
-      "size": 202852436
+      "sha256": "119056bac2b372acda55a1ab9b39c21a6d06c571ab9ceef1f7549c5f39d6c6a3",
+      "size": 75684794
     },
     "android-x86_64": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.1/GA8S-FLIX-3.29.1-android.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.2/GA8S-FLIX-3.29.2-android-x86_64.apk"
       ],
-      "sha256": "79f44aa5680aae0315c19140e493782f722aad6b7cbd6f87a96eff031e5ffe03",
-      "size": 202852436
+      "sha256": "d228a6fd51b8e9440e72d34923cac73322be2e5f5b4c0454cd380e47fdc0455b",
+      "size": 81982060
     }
   }
 }
