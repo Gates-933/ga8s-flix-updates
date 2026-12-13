@@ -1,29 +1,29 @@
 {
-  "version": "3.29.4",
+  "version": "3.29.5",
   "date": "2026-12-13",
-  "notes": "GA8S-FLIX 3.29.4\n- Your holiday look: crisp Christmas, New Year, Valentine's and Easter start-up pictures, lighter on every TV.\n- Up Next now appears earlier, before the credits begin.\n- Movies and series open in English when the video has an English audio track.\n- Faster start: the best source is found while you look at a title's page, so Play starts sooner.\n- Movies always aim for 1080p or 4K; series use 1080p or better first and 720p only when nothing better is available.\n- Music keeps going through short connection drops and carries on from the same spot when the internet returns.",
-  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.4",
+  "notes": "GA8S-FLIX 3.29.5\n- Source selection is back to the reliable way: every source is checked at once and the best quality plays, 4K and 1080p first.\n- On phones, pressing Back on a movie no longer closes the app.\n- Includes everything from 3.29.4: holiday start-up pictures, Up Next before the credits, English audio first, and music that rides out connection drops.",
+  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.5",
   "files": {
     "android-arm64-v8a": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.4/GA8S-FLIX-3.29.4-android-arm64-v8a.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.5/GA8S-FLIX-3.29.5-android-arm64-v8a.apk"
       ],
-      "sha256": "f049689ad318f130510e49d93af17dc267c4ddcb73504a7abc031a063a1f81e5",
-      "size": 79026968
+      "sha256": "5d23b28dab0becc67644b0a8768f7fdbba7509fc41e271d4a524ba2cafa5c7c9",
+      "size": 79024156
     },
     "android-armeabi-v7a": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.4/GA8S-FLIX-3.29.4-android-armeabi-v7a.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.5/GA8S-FLIX-3.29.5-android-armeabi-v7a.apk"
       ],
-      "sha256": "be55a040dcc483568df46cfc9180008adf56eb8efa79d55a07db07e314deb2f7",
-      "size": 76821444
+      "sha256": "114d1871922ffd0d68736d7b9b7d9d7e9a692ac1e6633d55b81823180bc53199",
+      "size": 76817704
     },
     "android-x86_64": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.4/GA8S-FLIX-3.29.4-android-x86_64.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.5/GA8S-FLIX-3.29.5-android-x86_64.apk"
       ],
-      "sha256": "6c7a2509a198902a87e74261bd5a027688499e5c3bc0c01dc4ed64983fa97a53",
-      "size": 83121594
+      "sha256": "a22b65f106a8f92eb7685f9e10438a71c2efc00ac0545b81d3f8ed15f2aa1a01",
+      "size": 83118282
     }
   }
 }
