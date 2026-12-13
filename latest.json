@@ -1,29 +1,29 @@
 {
-  "version": "3.29.3",
+  "version": "3.29.4",
   "date": "2026-12-13",
-  "notes": "GA8S-FLIX 3.29.3\n- Faster, sharper playback: every source is checked at once and the best quality link plays, 1080p or better first.\n- If a link stops working, playback moves to the next best one and carries on from where you were.\n- Reopening a movie you were watching no longer gets stuck buffering.\n- New cinematic Up Next with the next episode's artwork, a countdown that pauses with you, and Keep Watching.\n- TV remotes: Back puts the controls and menus away first, and only then leaves the player.\n- Phones: opening the notification drawer no longer sends the app back to the start or stops your music.\n- Music keeps playing while you browse movies and series, pauses when a movie starts, and continues after.\n- Shuffle starts on a random song; select several songs at once; scroll lyrics freely with Return to current lyric.\n- AniList manga tracking, more subtitle languages (all South African languages) and a new Updated sort.\n- Holiday themes for Christmas, New Year, Valentine's Day and Easter.",
-  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.3",
+  "notes": "GA8S-FLIX 3.29.4\n- Your holiday look: crisp Christmas, New Year, Valentine's and Easter start-up pictures, lighter on every TV.\n- Up Next now appears earlier, before the credits begin.\n- Movies and series open in English when the video has an English audio track.\n- Faster start: the best source is found while you look at a title's page, so Play starts sooner.\n- Movies always aim for 1080p or 4K; series use 1080p or better first and 720p only when nothing better is available.\n- Music keeps going through short connection drops and carries on from the same spot when the internet returns.",
+  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.4",
   "files": {
     "android-arm64-v8a": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.3/GA8S-FLIX-3.29.3-android-arm64-v8a.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.4/GA8S-FLIX-3.29.4-android-arm64-v8a.apk"
       ],
-      "sha256": "fb32fc190b721879d7cfcc3e5e84b0181342420574212cbed9eed9a6db9c4e36",
-      "size": 78623550
+      "sha256": "f049689ad318f130510e49d93af17dc267c4ddcb73504a7abc031a063a1f81e5",
+      "size": 79026968
     },
     "android-armeabi-v7a": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.3/GA8S-FLIX-3.29.3-android-armeabi-v7a.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.4/GA8S-FLIX-3.29.4-android-armeabi-v7a.apk"
       ],
-      "sha256": "5673f5dc7d49e0dd6ec3cecbc68a1d92587ac8ca8a30f854161dbbd8133d4a2b",
-      "size": 76411114
+      "sha256": "be55a040dcc483568df46cfc9180008adf56eb8efa79d55a07db07e314deb2f7",
+      "size": 76821444
     },
     "android-x86_64": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.3/GA8S-FLIX-3.29.3-android-x86_64.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.4/GA8S-FLIX-3.29.4-android-x86_64.apk"
       ],
-      "sha256": "7c8499497a0c5d55d536cede8bcefd3ee37e9bced9c0cfe66db74012c8376077",
-      "size": 82717344
+      "sha256": "6c7a2509a198902a87e74261bd5a027688499e5c3bc0c01dc4ed64983fa97a53",
+      "size": 83121594
     }
   }
 }
