@@ -1,29 +1,29 @@
 {
-  "version": "3.29.5",
-  "date": "2026-12-13",
-  "notes": "GA8S-FLIX 3.29.5\n- Source selection is back to the reliable way: every source is checked at once and the best quality plays, 4K and 1080p first.\n- On phones, pressing Back on a movie no longer closes the app.\n- Includes everything from 3.29.4: holiday start-up pictures, Up Next before the credits, English audio first, and music that rides out connection drops.",
-  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.5",
+  "version": "3.29.7",
+  "date": "2026-12-25",
+  "notes": "GA8S-FLIX 3.29.7\n- A new look for the whole app: smoky glass, clear pictures and smooth movement, on phones and TVs. You can switch it off under Settings > Appearance.\n- TVs: made for the remote, with smaller text and buttons so more fits on the screen.\n- The right film: when a source sends another film or episode, the app notices more often and does not play it.\n- Cinema recordings can be switched off under Settings > Playback.\n- Subtitles stay off until you switch them on yourself.\n- HDR can be switched on or off in the player, under Settings.\n- Radio has a new design.\n- Fixed: after \"Reconnecting\", or straight after signing in, some buttons and pages could stop opening.\n- Music and radio keep playing with the screen off, and respond straight away when you come back.\n- Referred by an ambassador? Enter their code when you sign up, or later under Settings > Account.\n- On TVs, the sign-up form stays visible above the keyboard.\n- Less buffering: a film that keeps stopping moves to a steadier source by itself, from the same moment, and a live channel that stops is opened again.\n- Smarter sources: 1080p and 4K come first, and the app learns which source suits which kind of film or series.\n- Stays quick: the app clears its own cache at night while you sleep, never while you watch, and never your downloads or sign-in.\n- Your favorite radio stations now follow you to all your devices.\n- Music no longer skips a song just because your phone or TV was busy for a moment.\n- Manga chapters open again after the app has reconnected.\n- Setting a parental PIN no longer pauses syncing on the device you set it on.\n- Play on another device: carry on watching on your TV (or phone) from the same moment. Both devices need this version.\n- Play always answers your tap, and playback starts again by itself if a press on Play did nothing.\n- TVs: pictures are made to use less memory, to help smaller TVs run better.\n- Phones: Play and Pause answer every press; the button stays on the screen while a film is paused.\n- Phones: the film no longer goes black to change to a quality the screen cannot show.\n- Phones: Play works on the first press after the phone was locked; no need to close and reopen the app.\n- Profiles: each person sets their own PIN and it opens their profile on every device. No parental PIN any more; the account password adds or deletes a profile, changes an age, and resets a forgotten PIN.\n- The account password box no longer breaks as it closes.",
+  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.7",
   "files": {
     "android-arm64-v8a": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.5/GA8S-FLIX-3.29.5-android-arm64-v8a.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.7/GA8S-FLIX-3.29.7-android-arm64-v8a.apk"
       ],
-      "sha256": "5d23b28dab0becc67644b0a8768f7fdbba7509fc41e271d4a524ba2cafa5c7c9",
-      "size": 79024156
+      "sha256": "b5fc7967249b9f2ff4ad72c573bd576a14e016943efdcbe74bee76ac2007a0fb",
+      "size": 85206533
     },
     "android-armeabi-v7a": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.5/GA8S-FLIX-3.29.5-android-armeabi-v7a.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.7/GA8S-FLIX-3.29.7-android-armeabi-v7a.apk"
       ],
-      "sha256": "114d1871922ffd0d68736d7b9b7d9d7e9a692ac1e6633d55b81823180bc53199",
-      "size": 76817704
+      "sha256": "46687c758e8cbbe20b77fc96e3baeaa765aaeebd9059e869a092a89957b01f9e",
+      "size": 82402435
     },
     "android-x86_64": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.5/GA8S-FLIX-3.29.5-android-x86_64.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.7/GA8S-FLIX-3.29.7-android-x86_64.apk"
       ],
-      "sha256": "a22b65f106a8f92eb7685f9e10438a71c2efc00ac0545b81d3f8ed15f2aa1a01",
-      "size": 83118282
+      "sha256": "b9ac5312d510dbfbad046ba7bf595565ab451fb5f26ce8ea36e278e54aa30444",
+      "size": 89639644
     }
   }
 }
