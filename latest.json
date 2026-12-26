@@ -1,29 +1,29 @@
 {
-  "version": "3.29.8",
-  "date": "2026-12-26",
-  "notes": "GA8S-FLIX 3.29.8\n- TVs: the screen saver no longer starts while a film is playing.\n- Film pages take on the colours of the film you are on: the background changes softly as you move or scroll, and the glass buttons let it shine through.\n- Phones: posters and cards now have clean, round edges everywhere.\n- Film page: the poster steps back softly while the trailer plays, so the two no longer get in each other's way.\n- Film page: the cast in round pictures that appear together, instead of loading one by one.\n- TVs: the app uses less memory while you are in another app.\n- Phones: choose Music mode or All in one when the app opens. Music mode has only your music and radio, with simple buttons for in the car. Change it any time in Settings > Appearance.\n- Phones: a new now playing page: the song's cover fills the top and melts into its own colours.\n- Music mode on phones: say a song's name, sing a line, or hold the phone near a song that is playing. The app finds the song and plays it, or shows you a short list to choose from. Works best with English songs.\n- New Neon theme for music on phones that takes on the colours of the song's cover: Settings, Appearance, Music theme, or the palette button in music mode.\n- Music: when a song gives no sound, the app now refreshes its own music player by itself and carries on with the same song, instead of you having to close the app.",
-  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.8",
+  "version": "3.29.9",
+  "date": "2026-12-27",
+  "notes": "GA8S-FLIX 3.29.9\r\n- Your devices stay the same again: on some devices films, series, My List, music and radio were not carried over to your other devices. That is repaired.\r\n- Recently played music and radio stations now follow your profile to your other devices.\r\n- Live TV: portals and playlists you add yourself, the channels you star in them, and your place in a portal's films and episodes now follow your profile too. Portals the app finds for you, and channels you star in those, stay on the device where you starred them.\r\n- Live TV: checking your portals without internet no longer takes your own portals away.\r\n- Music: lyrics you put in step with a song are now right on your other devices too.",
+  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.9",
   "files": {
     "android-arm64-v8a": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.8/GA8S-FLIX-3.29.8-android-arm64-v8a.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.9/GA8S-FLIX-3.29.9-android-arm64-v8a.apk"
       ],
-      "sha256": "38d6931f138f0bcbcdad4a0210463eb37cf29584d3eebdd3c31935c062288b35",
-      "size": 85307985
+      "sha256": "f611eddeb888cba3b6abf2f79202ed35e5f86d2aa7ae802f3a34a86640e2ff6a",
+      "size": 85327605
     },
     "android-armeabi-v7a": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.8/GA8S-FLIX-3.29.8-android-armeabi-v7a.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.9/GA8S-FLIX-3.29.9-android-armeabi-v7a.apk"
       ],
-      "sha256": "a53fb62a25edb60f7f7fa6b783c580d8de55ad594f597b856868d98047e7ae19",
-      "size": 82517471
+      "sha256": "f9e60b201b12d627e564869e2ac117e8cd99e9cb9a12f03cf3e7805f4ea875fe",
+      "size": 82546359
     },
     "android-x86_64": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.8/GA8S-FLIX-3.29.8-android-x86_64.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.9/GA8S-FLIX-3.29.9-android-x86_64.apk"
       ],
-      "sha256": "cf9ad5554b2cf243827b3c0e02b79d36c945336140bb77c1a88141960ad1b41a",
-      "size": 89742748
+      "sha256": "515c45829f7559c1c4ba7ffba11cee8d5bef7cc9f198c00a6ac2032b16d6154a",
+      "size": 89769300
     }
   }
 }
