@@ -1,29 +1,29 @@
 {
-  "version": "3.29.7",
-  "date": "2026-12-25",
-  "notes": "GA8S-FLIX 3.29.7\n- A new look for the whole app: smoky glass, clear pictures and smooth movement, on phones and TVs. You can switch it off under Settings > Appearance.\n- TVs: made for the remote, with smaller text and buttons so more fits on the screen.\n- The right film: when a source sends another film or episode, the app notices more often and does not play it.\n- Cinema recordings can be switched off under Settings > Playback.\n- Subtitles stay off until you switch them on yourself.\n- HDR can be switched on or off in the player, under Settings.\n- Radio has a new design.\n- Fixed: after \"Reconnecting\", or straight after signing in, some buttons and pages could stop opening.\n- Music and radio keep playing with the screen off, and respond straight away when you come back.\n- Referred by an ambassador? Enter their code when you sign up, or later under Settings > Account.\n- On TVs, the sign-up form stays visible above the keyboard.\n- Less buffering: a film that keeps stopping moves to a steadier source by itself, from the same moment, and a live channel that stops is opened again.\n- Smarter sources: 1080p and 4K come first, and the app learns which source suits which kind of film or series.\n- Stays quick: the app clears its own cache at night while you sleep, never while you watch, and never your downloads or sign-in.\n- Your favorite radio stations now follow you to all your devices.\n- Music no longer skips a song just because your phone or TV was busy for a moment.\n- Manga chapters open again after the app has reconnected.\n- Setting a parental PIN no longer pauses syncing on the device you set it on.\n- Play on another device: carry on watching on your TV (or phone) from the same moment. Both devices need this version.\n- Play always answers your tap, and playback starts again by itself if a press on Play did nothing.\n- TVs: pictures are made to use less memory, to help smaller TVs run better.\n- Phones: Play and Pause answer every press; the button stays on the screen while a film is paused.\n- Phones: the film no longer goes black to change to a quality the screen cannot show.\n- Phones: Play works on the first press after the phone was locked; no need to close and reopen the app.\n- Profiles: each person sets their own PIN and it opens their profile on every device. No parental PIN any more; the account password adds or deletes a profile, changes an age, and resets a forgotten PIN.\n- The account password box no longer breaks as it closes.",
-  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.7",
+  "version": "3.29.8",
+  "date": "2026-12-26",
+  "notes": "GA8S-FLIX 3.29.8\n- TVs: the screen saver no longer starts while a film is playing.\n- Film pages take on the colours of the film you are on: the background changes softly as you move or scroll, and the glass buttons let it shine through.\n- Phones: posters and cards now have clean, round edges everywhere.\n- Film page: the poster steps back softly while the trailer plays, so the two no longer get in each other's way.\n- Film page: the cast in round pictures that appear together, instead of loading one by one.\n- TVs: the app uses less memory while you are in another app.\n- Phones: choose Music mode or All in one when the app opens. Music mode has only your music and radio, with simple buttons for in the car. Change it any time in Settings > Appearance.\n- Phones: a new now playing page: the song's cover fills the top and melts into its own colours.\n- Music mode on phones: say a song's name, sing a line, or hold the phone near a song that is playing. The app finds the song and plays it, or shows you a short list to choose from. Works best with English songs.\n- New Neon theme for music on phones that takes on the colours of the song's cover: Settings, Appearance, Music theme, or the palette button in music mode.\n- Music: when a song gives no sound, the app now refreshes its own music player by itself and carries on with the same song, instead of you having to close the app.",
+  "page": "https://github.com/Gates-933/ga8s-flix-updates/releases/tag/v3.29.8",
   "files": {
     "android-arm64-v8a": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.7/GA8S-FLIX-3.29.7-android-arm64-v8a.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.8/GA8S-FLIX-3.29.8-android-arm64-v8a.apk"
       ],
-      "sha256": "b5fc7967249b9f2ff4ad72c573bd576a14e016943efdcbe74bee76ac2007a0fb",
-      "size": 85206533
+      "sha256": "38d6931f138f0bcbcdad4a0210463eb37cf29584d3eebdd3c31935c062288b35",
+      "size": 85307985
     },
     "android-armeabi-v7a": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.7/GA8S-FLIX-3.29.7-android-armeabi-v7a.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.8/GA8S-FLIX-3.29.8-android-armeabi-v7a.apk"
       ],
-      "sha256": "46687c758e8cbbe20b77fc96e3baeaa765aaeebd9059e869a092a89957b01f9e",
-      "size": 82402435
+      "sha256": "a53fb62a25edb60f7f7fa6b783c580d8de55ad594f597b856868d98047e7ae19",
+      "size": 82517471
     },
     "android-x86_64": {
       "urls": [
-        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.7/GA8S-FLIX-3.29.7-android-x86_64.apk"
+        "https://github.com/Gates-933/ga8s-flix-updates/releases/download/v3.29.8/GA8S-FLIX-3.29.8-android-x86_64.apk"
       ],
-      "sha256": "b9ac5312d510dbfbad046ba7bf595565ab451fb5f26ce8ea36e278e54aa30444",
-      "size": 89639644
+      "sha256": "cf9ad5554b2cf243827b3c0e02b79d36c945336140bb77c1a88141960ad1b41a",
+      "size": 89742748
     }
   }
 }
